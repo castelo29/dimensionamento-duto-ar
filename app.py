@@ -9,7 +9,6 @@ from graficos import grafico_dp_vs_diametro, grafico_velocidade_vs_diametro, gra
 st.set_page_config(page_title="Dimensionamento de Duto de Ar", page_icon="🌬️")
 
 st.title("🌬️ Dimensionamento de Duto de Ar")
-st.caption("Baseado na metodologia ABRAVA — Masterplan Engenheiros Associados")
 
 aba_calcular, aba_diametro, aba_vazao, aba_retangular, aba_grafico = st.tabs(
     ["Calcular ΔP", "Achar Diâmetro", "Achar Vazão", "Duto Retangular", "📈 Gráfico"]
